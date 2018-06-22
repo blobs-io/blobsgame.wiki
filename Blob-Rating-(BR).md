@@ -1,0 +1,1 @@
+Blob Rating is an assigned value that every player has. Gain more of it, and you look better. Lose it, and you look like... well, a loser.
