@@ -1,1 +1,0 @@
-Levels are exactly what they sound like. Gain XP from playing the game, and you'll level up! Leveling up unlocks new blob skins for you to use.
